@@ -131,39 +131,39 @@ export default function Reviews() {
               </div>
 
               {/* Rating Breakdown & Atelier Standards */}
-              <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
-                <div className="p-4 sm:p-5 rounded-xl bg-[#EFE4DA]/60 border border-[#DED6C8]/60">
-                  <span className="text-xs uppercase tracking-wider text-[#777268] font-medium block mb-1">
+              <div className="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-6 text-left">
+                <div className="p-3.5 sm:p-5 rounded-xl bg-[#EFE4DA]/60 border border-[#DED6C8]/60">
+                  <span className="text-[10px] sm:text-xs uppercase tracking-wider text-[#777268] font-medium block mb-1">
                     Client Satisfaction
                   </span>
-                  <h4 className="font-serif text-3xl font-medium text-[#173D2C] mb-1">
+                  <h4 className="font-serif text-2xl sm:text-3xl font-medium text-[#173D2C] mb-1">
                     {reviewStats.satisfactionRate}
                   </h4>
-                  <p className="text-xs text-[#777268] font-light leading-relaxed">
+                  <p className="text-[11px] sm:text-xs text-[#777268] font-light leading-relaxed">
                     Evaluated across paper tactility, foil registration, and structural fit.
                   </p>
                 </div>
 
-                <div className="p-4 sm:p-5 rounded-xl bg-[#EFE4DA]/60 border border-[#DED6C8]/60">
-                  <span className="text-xs uppercase tracking-wider text-[#777268] font-medium block mb-1">
+                <div className="p-3.5 sm:p-5 rounded-xl bg-[#EFE4DA]/60 border border-[#DED6C8]/60">
+                  <span className="text-[10px] sm:text-xs uppercase tracking-wider text-[#777268] font-medium block mb-1">
                     Repeat Commission Rate
                   </span>
-                  <h4 className="font-serif text-3xl font-medium text-[#173D2C] mb-1">
+                  <h4 className="font-serif text-2xl sm:text-3xl font-medium text-[#173D2C] mb-1">
                     {reviewStats.repeatOrderRate}
                   </h4>
-                  <p className="text-xs text-[#777268] font-light leading-relaxed">
+                  <p className="text-[11px] sm:text-xs text-[#777268] font-light leading-relaxed">
                     Long-term packaging production partnerships for seasonal collections.
                   </p>
                 </div>
 
-                <div className="p-4 sm:p-5 rounded-xl bg-[#EFE4DA]/60 border border-[#DED6C8]/60">
-                  <span className="text-xs uppercase tracking-wider text-[#777268] font-medium block mb-1">
+                <div className="col-span-2 sm:col-span-1 p-3.5 sm:p-5 rounded-xl bg-[#EFE4DA]/60 border border-[#DED6C8]/60">
+                  <span className="text-[10px] sm:text-xs uppercase tracking-wider text-[#777268] font-medium block mb-1">
                     Pre-Production Proofing
                   </span>
-                  <h4 className="font-serif text-3xl font-medium text-[#173D2C] mb-1">
+                  <h4 className="font-serif text-2xl sm:text-3xl font-medium text-[#173D2C] mb-1">
                     100%
                   </h4>
-                  <p className="text-xs text-[#777268] font-light leading-relaxed">
+                  <p className="text-[11px] sm:text-xs text-[#777268] font-light leading-relaxed">
                     Full unprinted white mockups or physical swatch sets before mass run.
                   </p>
                 </div>
@@ -190,7 +190,7 @@ export default function Reviews() {
           </div>
 
           {/* Reviews Grid - Uniform card dimensions */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mb-20">
+          <div className="grid grid-cols-2 gap-3 sm:gap-8 mb-20">
             {filteredReviews.map((rev, idx) => (
               <motion.div
                 key={rev.id}
@@ -199,62 +199,63 @@ export default function Reviews() {
                 transition={{ duration: 0.4, delay: idx * 0.06 }}
                 className="h-full flex flex-col"
               >
-                <div className="group flex flex-col justify-between w-full h-full min-h-[430px] sm:min-h-[450px] bg-[#F6EDE3] border border-[#DED6C8] rounded-2xl p-6 sm:p-8 text-left shadow-sm hover:border-[#173D2C] hover:shadow-lg transition-all duration-300">
+                <div className="group flex flex-col justify-between w-full h-full min-h-[300px] sm:min-h-[450px] bg-[#F6EDE3] border border-[#DED6C8] rounded-xl sm:rounded-2xl p-3 sm:p-8 text-left shadow-sm hover:border-[#173D2C] hover:shadow-lg transition-all duration-300">
                   
                   {/* Upper Content Slot */}
                   <div className="flex flex-col flex-grow">
                     {/* Top Row: Stars, Verified Badge, Date */}
-                    <div className="flex flex-wrap items-center justify-between gap-2.5 mb-4 pb-3 border-b border-[#DED6C8]/70">
-                      <div className="flex items-center space-x-1 shrink-0">
+                    <div className="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2.5 mb-2.5 sm:mb-4 pb-2 sm:pb-3 border-b border-[#DED6C8]/70">
+                      <div className="flex items-center space-x-0.5 sm:space-x-1 shrink-0">
                         {[...Array(rev.rating)].map((_, i) => (
-                          <Star key={i} className="w-4 h-4 fill-[#B48A4A] text-[#B48A4A]" />
+                          <Star key={i} className="w-3 h-3 sm:w-4 sm:h-4 fill-[#B48A4A] text-[#B48A4A]" />
                         ))}
                       </div>
 
-                      <div className="flex items-center space-x-2.5 text-xs text-[#777268] shrink-0">
+                      <div className="flex items-center space-x-1.5 sm:space-x-2.5 text-[10px] sm:text-xs text-[#777268] shrink-0">
                         {rev.verified && (
-                          <span className="inline-flex items-center text-[11px] font-medium text-[#173D2C] bg-[#EAF1EC] px-2.5 py-0.5 rounded-full border border-[#173D2C]/10">
-                            <ShieldCheck className="w-3.5 h-3.5 mr-1 text-[#173D2C]" />
-                            Verified Client
+                          <span className="inline-flex items-center text-[9px] sm:text-[11px] font-medium text-[#173D2C] bg-[#EAF1EC] px-1.5 sm:px-2.5 py-0.5 rounded-full border border-[#173D2C]/10">
+                            <ShieldCheck className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 mr-0.5 sm:mr-1 text-[#173D2C]" />
+                            <span className="sm:hidden">Verified</span>
+                            <span className="hidden sm:inline">Verified Client</span>
                           </span>
                         )}
-                        <span>{rev.date}</span>
+                        <span className="hidden sm:inline">{rev.date}</span>
                       </div>
                     </div>
 
                     {/* Project Badge - Fixed height slot */}
-                    <div className="h-7 mb-3.5 flex items-center">
+                    <div className="h-6 sm:h-7 mb-2 sm:mb-3.5 flex items-center">
                       {rev.project && (
-                        <span className="inline-flex items-center text-[11px] text-[#173D2C] bg-[#EFE4DA] px-2.5 py-1 rounded border border-[#DED6C8]/80 font-mono truncate max-w-full">
-                          <Package className="w-3 h-3 mr-1.5 text-[#B48A4A] shrink-0" />
+                        <span className="inline-flex items-center text-[9px] sm:text-[11px] text-[#173D2C] bg-[#EFE4DA] px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded border border-[#DED6C8]/80 font-mono truncate max-w-full">
+                          <Package className="w-2.5 h-2.5 sm:w-3 sm:h-3 mr-1 sm:mr-1.5 text-[#B48A4A] shrink-0" />
                           <span className="truncate">{rev.project}</span>
                         </span>
                       )}
                     </div>
 
                     {/* Review Headline - Fixed 2-line height container */}
-                    <div className="min-h-[3.25rem] sm:min-h-[3.75rem] flex items-start mb-3">
-                      <h3 className="font-serif text-xl sm:text-2xl font-medium text-[#173D2C] leading-snug line-clamp-2">
+                    <div className="min-h-[2.5rem] sm:min-h-[3.75rem] flex items-start mb-2 sm:mb-3">
+                      <h3 className="font-serif text-sm sm:text-2xl font-medium text-[#173D2C] leading-snug line-clamp-2">
                         "{rev.title}"
                       </h3>
                     </div>
 
-                    {/* Review Narrative Content - Clamped uniformly to 5 lines */}
-                    <p className="text-sm text-[#24221E] font-light leading-relaxed line-clamp-5 flex-grow mb-6">
+                    {/* Review Narrative Content - Clamped uniformly */}
+                    <p className="text-[11px] sm:text-sm text-[#24221E] font-light leading-snug sm:leading-relaxed line-clamp-4 sm:line-clamp-5 flex-grow mb-3 sm:mb-6">
                       {rev.content}
                     </p>
                   </div>
 
                   {/* Author Credentials - Anchored to bottom across all cards */}
-                  <div className="pt-4 border-t border-[#DED6C8]/70 mt-auto flex items-center space-x-3.5 shrink-0">
-                    <div className="w-10 h-10 rounded-full bg-[#EFE4DA] border border-[#DED6C8] flex items-center justify-center font-serif text-sm font-semibold text-[#173D2C] shrink-0">
+                  <div className="pt-2.5 sm:pt-4 border-t border-[#DED6C8]/70 mt-auto flex items-center space-x-2 sm:space-x-3.5 shrink-0">
+                    <div className="w-7 h-7 sm:w-10 sm:h-10 rounded-full bg-[#EFE4DA] border border-[#DED6C8] flex items-center justify-center font-serif text-[10px] sm:text-sm font-semibold text-[#173D2C] shrink-0">
                       {rev.author.split(' ').map((n) => n[0]).join('').slice(0, 2)}
                     </div>
                     <div className="min-w-0 flex-1">
-                      <h4 className="text-sm font-semibold text-[#24221E] truncate">
+                      <h4 className="text-xs sm:text-sm font-semibold text-[#24221E] truncate">
                         {rev.author}
                       </h4>
-                      <p className="text-xs text-[#777268] font-light truncate">
+                      <p className="text-[10px] sm:text-xs text-[#777268] font-light truncate">
                         {rev.role} · <span className="font-medium text-[#173D2C]">{rev.brand}</span> ({rev.location})
                       </p>
                     </div>

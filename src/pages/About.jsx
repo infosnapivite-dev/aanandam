@@ -108,19 +108,19 @@ export default function About() {
           {/* Stats Bar */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 py-16 text-center">
             <div className="p-4">
-              <p className="font-serif text-4xl sm:text-5xl text-[#173D2C] font-semibold">250</p>
+              <p className="font-sans tracking-tight text-4xl sm:text-5xl text-[#173D2C] font-semibold">250</p>
               <p className="text-xs uppercase tracking-widest text-[#777268] mt-2">Low Minimum Order Quantity</p>
             </div>
             <div className="p-4">
-              <p className="font-serif text-4xl sm:text-5xl text-[#173D2C] font-semibold">10–14</p>
+              <p className="font-sans tracking-tight text-4xl sm:text-5xl text-[#173D2C] font-semibold">10–14</p>
               <p className="text-xs uppercase tracking-widest text-[#777268] mt-2">Days Average Production</p>
             </div>
             <div className="p-4">
-              <p className="font-serif text-4xl sm:text-5xl text-[#173D2C] font-semibold">100%</p>
+              <p className="font-sans tracking-tight text-4xl sm:text-5xl text-[#173D2C] font-semibold">100%</p>
               <p className="text-xs uppercase tracking-widest text-[#777268] mt-2">Bespoke Dimension Customization</p>
             </div>
             <div className="p-4">
-              <p className="font-serif text-4xl sm:text-5xl text-[#173D2C] font-semibold">FSC</p>
+              <p className="font-sans tracking-tight text-4xl sm:text-5xl text-[#173D2C] font-semibold">FSC</p>
               <p className="text-xs uppercase tracking-widest text-[#777268] mt-2">Certified Responsibly Sourced</p>
             </div>
           </div>

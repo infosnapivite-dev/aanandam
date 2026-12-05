@@ -51,7 +51,7 @@ export default function Gallery() {
           </div>
 
           {/* Gallery Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
             {filteredItems.map((item, idx) => (
               <motion.div
                 key={item.id}
@@ -69,20 +69,20 @@ export default function Gallery() {
                     imgClassName="transition-transform duration-500 ease-out group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-[#173D2C]/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                    <span className="bg-[#F6EDE3] text-[#173D2C] text-xs font-medium px-4 py-2 rounded-full inline-flex items-center shadow-md">
-                      Inspect Details <ArrowUpRight className="w-3.5 h-3.5 ml-1" />
+                    <span className="bg-[#F6EDE3] text-[#173D2C] text-[10px] sm:text-xs font-medium px-3 sm:px-4 py-1.5 sm:py-2 rounded-full inline-flex items-center shadow-md">
+                      Inspect Details <ArrowUpRight className="w-3 h-3 sm:w-3.5 sm:h-3.5 ml-1" />
                     </span>
                   </div>
                 </div>
 
-                <div className="p-4 sm:p-5 bg-[#F6EDE3] flex-grow text-left">
-                  <span className="text-[10px] font-semibold tracking-widest uppercase text-[#B48A4A]">
+                <div className="p-3 sm:p-5 bg-[#F6EDE3] flex-grow text-left">
+                  <span className="text-[9px] sm:text-[10px] font-semibold tracking-wider sm:tracking-widest uppercase text-[#B48A4A] block">
                     {item.category}
                   </span>
-                  <h3 className="font-serif text-xl text-[#24221E] font-medium mt-1 mb-1.5 group-hover:text-[#173D2C] transition-colors">
+                  <h3 className="font-serif text-sm sm:text-xl leading-snug text-[#24221E] font-medium mt-1 mb-1 sm:mb-1.5 group-hover:text-[#173D2C] transition-colors">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-[#777268] font-light line-clamp-2">
+                  <p className="text-[11px] sm:text-xs text-[#777268] font-light line-clamp-2">
                     {item.description}
                   </p>
                 </div>
