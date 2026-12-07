@@ -62,10 +62,11 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="font-serif text-[32px] xs:text-[36px] sm:text-[48px] md:text-[66px] lg:text-[74px] xl:text-[80px] leading-[1.08] sm:leading-[1.03] text-[#24221E] font-normal tracking-[-0.02em] mb-2.5 sm:mb-8"
+            className="font-serif text-[34px] xs:text-[38px] sm:text-[48px] md:text-[66px] lg:text-[74px] xl:text-[80px] leading-[1.08] sm:leading-[1.03] text-[#24221E] font-normal tracking-[-0.02em] mb-2.5 sm:mb-8"
           >
-            Packaging<br />
-            that elevates<br />
+            Packaging<br className="hidden sm:inline" />{' '}
+            that<br className="sm:hidden" />{' '}
+            elevates<br className="hidden sm:inline" />{' '}
             <span className="italic font-normal">your story</span>
           </motion.h1>
 
